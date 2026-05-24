@@ -1,0 +1,175 @@
+/* style.css */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  min-height:100vh;
+  background:linear-gradient(135deg,#ff758c,#ff7eb3,#ffc3a0);
+  overflow-x:hidden;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+}
+
+.hero,
+.page{
+  width:100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.glass-card{
+  width:90%;
+  max-width:750px;
+  padding:40px;
+  border-radius:30px;
+  background:rgba(255,255,255,0.15);
+  backdrop-filter:blur(15px);
+  border:1px solid rgba(255,255,255,0.3);
+  text-align:center;
+  box-shadow:0 8px 32px rgba(0,0,0,0.2);
+  animation:fadeUp 1s ease;
+}
+
+.profile-img{
+  width:250px;
+  height:350px;
+  object-fit:cover;
+  border-radius:25px;
+  border:5px solid white;
+  box-shadow:0 0 25px rgba(255,255,255,0.5);
+  margin-bottom:25px;
+}
+
+h1{
+  color:white;
+  font-size:42px;
+  margin-bottom:20px;
+}
+
+p{
+  color:white;
+  font-size:20px;
+  line-height:1.8;
+  margin-bottom:30px;
+}
+
+.btn,
+.yes-btn{
+  display:inline-block;
+  padding:15px 35px;
+  border-radius:50px;
+  text-decoration:none;
+  background:white;
+  color:#ff3d6e;
+  font-size:18px;
+  font-weight:600;
+  border:none;
+  cursor:pointer;
+  transition:0.4s;
+  margin-top:15px;
+}
+
+.btn:hover,
+.yes-btn:hover{
+  transform:scale(1.08);
+  background:#ff3d6e;
+  color:white;
+}
+
+.gallery{
+  display:flex;
+  gap:15px;
+  justify-content:center;
+  flex-wrap:wrap;
+  margin-bottom:25px;
+}
+
+.gallery img{
+  width:180px;
+  height:230px;
+  object-fit:cover;
+  border-radius:20px;
+  border:3px solid white;
+  transition:0.4s;
+}
+
+.gallery img:hover{
+  transform:scale(1.05);
+}
+
+.quote-box{
+  background:rgba(255,255,255,0.2);
+  padding:20px;
+  border-radius:20px;
+  color:white;
+  font-size:18px;
+  margin-bottom:25px;
+}
+
+#loveMessage,
+#finalText{
+  color:white;
+  margin-top:25px;
+  font-size:28px;
+}
+
+.hearts::before,
+.hearts::after{
+  content:"💖 💕 💗 💞";
+  position:absolute;
+  width:100%;
+  top:0;
+  left:0;
+  font-size:30px;
+  animation:float 15s linear infinite;
+  opacity:0.5;
+}
+
+@keyframes float{
+  0%{
+    transform:translateY(100vh);
+  }
+  100%{
+    transform:translateY(-120vh);
+  }
+}
+
+@keyframes fadeUp{
+  from{
+    opacity:0;
+    transform:translateY(40px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+@media(max-width:768px){
+
+  h1{
+    font-size:30px;
+  }
+
+  p{
+    font-size:17px;
+  }
+
+  .profile-img{
+    width:220px;
+    height:300px;
+  }
+
+  .gallery img{
+    width:130px;
+    height:180px;
+  }
+}
